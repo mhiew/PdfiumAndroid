@@ -3,7 +3,7 @@ apply plugin: 'kotlin-android'
 
 android {
     namespace "com.shockwave.pdfium"
-    ndkVersion "29.0.13599879"
+    ndkVersion '29.0.13599879'
     compileSdkVersion 36
 
     defaultConfig {
