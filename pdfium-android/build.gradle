@@ -68,12 +68,6 @@ android {
     }
 
     // endregion
-
-    packagingOptions {
-        jniLibs {
-            excludes += ['**/libc++_shared.so']
-        }
-    }
 }
 
 dependencies {
