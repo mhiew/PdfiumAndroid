@@ -1,2 +1,5 @@
 jdk:
-  - openjdk17
+  - openjdk11
+
+before_install:
+  - sdkmanager "ndk;29.0.13599879"
